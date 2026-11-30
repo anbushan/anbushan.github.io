@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
 <loc>https://anbushan.github.io/portfolio/</loc>
-<lastmod>2026-11-30T08:04:08.701Z</lastmod>
+<image:image>
+<image:loc>https://anbushan.github.io/portfolio/anbu-profile.webp</image:loc>
+</image:image>
+<image:image>
+<image:loc>https://anbushan.github.io/portfolio/opengraph-image.jpg</image:loc>
+</image:image>
+<lastmod>2026-11-30T08:11:08.074Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>

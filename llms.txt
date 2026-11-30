@@ -1,0 +1,24 @@
+# Anbazhagan Venkatesan — apps and portfolio
+
+> Home of Anbazhagan Venkatesan's portfolio and the support, privacy and terms pages for his Android apps, desktop tool and Chrome extension.
+
+- [Portfolio](https://anbushan.github.io/portfolio/): profile, experience, skills, projects and products
+- [Portfolio summary for LLMs](https://anbushan.github.io/portfolio/llms.txt)
+
+## App pages
+
+- [BillPannu](https://anbushan.github.io/billpannu/): BillPannu – free offline GST billing, stock and udhaar app for Indian shops, in Tamil, Hindi and 8 more languages.
+- [Grabit](https://anbushan.github.io/grabit/): Grabit – a Chrome extension that downloads video, audio, images and files from the web pages you visit. Quality picker, convert, trim, ZIP. Runs on your computer, no account.
+- [Kalakku](https://anbushan.github.io/kalakku/): Kalakku – video and photo editor for Android, in Tamil and English.
+- [Nalam](https://anbushan.github.io/nalam/): Nalam (நலம்) – private health and fitness tracker in Tamil, Hindi and English: steps, workouts, yoga, food, water and sleep. Offline, no account, no ads.
+- [NetKaval](https://anbushan.github.io/netkaval/): NetKaval – see who's on your Wi-Fi, test your internet speed, check your router's security and find hidden cameras. 25+ free network tools, no account.
+- [Orbit Pointer](https://anbushan.github.io/orbitpointer/): Orbit Pointer – satellite dish alignment with exact angles, compass, AR, 3D dish view, rain and sun-outage alerts, ISS tracking and installer tools.
+- [Panchanga Plus](https://anbushan.github.io/panchangaplus/): Panchanga Plus (ಪಂಚಾಂಗ ಪ್ಲಸ್) – offline Kannada calendar and panchanga with Rahu kala, festivals, rashi bhavishya, marriage matching and widgets.
+- [2048 Merge: Slide & Drop](https://anbushan.github.io/play2048merge/): Free 2048 puzzle game for Android: Classic, Drop & merge, Daily board, 64 levels and 2-minute Versus races.
+- [Rashi Saathi · राशि साथी](https://anbushan.github.io/rashisaathi/): Rashi Saathi (राशि साथी) – daily rashifal, Panchang, free kundli, kundli matching, muhurat, festivals and vrat in Hindi and English. Calculated on your phone, no account.
+- [StatusKeep](https://anbushan.github.io/statuskeep/)
+- [Tamil Calendar](https://anbushan.github.io/tamilcalendar/): Tamil Calendar (தமிழ் நாட்காட்டி) – offline Tamil calendar, panchangam, nalla neram, rasipalan and festivals.
+- [Tamil Keyboard](https://anbushan.github.io/tamilkeyboard/): Tamil Keyboard – type Tanglish, get Tamil. A keyboard for Android with stickers, voice, handwriting and themes.
+- [Telugu Panchangam](https://anbushan.github.io/telugucalendar/): Telugu Panchangam (తెలుగు పంచాంగం) – offline Telugu calendar, panchangam, Rahu kalam, festivals, muhurtham, jathakam and rasi phalalu.
+- [Vannam Call Screen](https://anbushan.github.io/vannam/): Vannam – a clean, iPhone-style phone app with Contact Posters, 60+ call themes, call blocking and Medical ID. Free, no account, your contacts stay on your phone.
+- [Vettri Thondan](https://anbushan.github.io/vettri-thondan/): Vettri Thondan: news, events, announcements, district office-bearers, candidates and government schemes in Tamil and English. Unofficial supporter app.

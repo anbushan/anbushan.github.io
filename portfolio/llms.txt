@@ -1,0 +1,62 @@
+# Anbazhagan Venkatesan
+
+> Anbazhagan Venkatesan, a Technical Lead in Bengaluru, builds web platforms, 15 Android apps, desktop tools and Chrome extensions with React, Next.js and Kotlin.
+
+- Role: Technical Lead at InfoVision Labs India Private Limited
+- Location: Bengaluru, Karnataka, India
+- Email: anbushanthi001@gmail.com
+- WhatsApp: +919739835139
+- GitHub: https://github.com/anbushan
+- LinkedIn: https://www.linkedin.com/in/anbu-venkatesan/
+- Portfolio: https://anbushan.github.io/portfolio/
+
+## About
+
+My name is Anbazhagan Venkatesan. I am a professional and enthusiastic programmer in my daily life. I am a quick learner with a self-learning attitude. I love to learn and explore new technologies and am passionate about problem-solving. I love almost all the stacks of web application development and love to make the web more open to the world. My core skill is based on JavaScript and I love to do most of the things using JavaScript. I am available for any kind of job opportunity that suits my skills and interests.
+
+## Experience
+
+- Technical Lead, InfoVision Labs India Private Limited (July 2024 - Present)
+- FullStack Developer, Szigony Technologies Pvt Ltd (Nov 2018 - June 2024)
+
+## Education
+
+- Master of Computer Applications (MCA), Adhiyamaan College of Engineering, Hosur (2015 - 2018)
+- Bachelor of Science (B.Sc), Government Arts College, Salem-7 (2012 - 2015)
+- Higher Secondary School (HSC), Government Boys Higher Secondary School, Uthangarai (2010 - 2012)
+- Secondary School Leaving Certificate (SSLC), Government High School, Konapatti (2010)
+
+## Skills
+
+HTML, CSS, Javascript, Typescript, React, Next JS, React Native, Kotlin, Tailwind, MongoDB, MySQL, PostgreSQL, Git, AWS, Bootstrap, Docker, Go, Figma, Firebase, MaterialUI, Nginx, Strapi
+
+## Products
+
+- [PDFCure](https://pdf-cure.vercel.app/): Web browser · Live. Free PDF tools that never leave your browser. 50+ tools to merge, split, compress, convert, sign, and edit PDFs — all processed locally in your browser, no account and no file uploads required.
+- [Grabit](https://anbushan.github.io/grabit/): Google Chrome · Coming soon. Download video, audio, images and files from any page. A Chrome side-panel downloader with a quality picker, convert, trim and ZIP. Everything runs on your computer — no backend, no account.
+- [PDFCure Desktop](https://pdf-cure.vercel.app/): Windows, macOS · Coming soon. PDFCure's core tools as a native, offline desktop app. Merge, split, compress and edit PDFs natively and offline, with the full 200+ tool catalogue one click away. Built with Tauri, React and Rust.
+- [Tamil Calendar](https://anbushan.github.io/tamilcalendar/): Android · Coming soon. தமிழ் நாட்காட்டி — offline Tamil calendar. Panchangam, nalla neram, rasipalan, jathagam and festivals, all calculated on the phone with no backend.
+- [Telugu Panchangam](https://anbushan.github.io/telugucalendar/): Android · Coming soon. తెలుగు పంచాంగం — offline Telugu calendar. Panchangam, Rahu kalam, festivals, muhurtham, jathakam and rasi phalalu, with a Wear OS companion.
+- [Panchanga Plus](https://anbushan.github.io/panchangaplus/): Android · Coming soon. ಪಂಚಾಂಗ ಪ್ಲಸ್ — offline Kannada calendar. Daily panchanga, Rahu kala, festivals, rashi bhavishya, marriage matching, reminders and home-screen widgets.
+- [Tamil Keyboard](https://anbushan.github.io/tamilkeyboard/): Android · Coming soon. Type Tanglish, get Tamil. Type “vanakkam”, get “வணக்கம்”. A native Android keyboard with stickers, voice, handwriting and themes — nothing leaves the phone.
+- [BillPannu](https://anbushan.github.io/billpannu/): Android · Coming soon. Free offline GST billing for Indian shops. Billing, stock and udhaar in Tamil, Hindi and 8 more languages. Works fully offline, no backend.
+- [Nalam](https://anbushan.github.io/nalam/): Android · Coming soon. நலம் — private health & fitness tracker. Steps, workouts, yoga, food, water and sleep in Tamil, Hindi and English. Offline, no account, no ads.
+- [NetKaval](https://anbushan.github.io/netkaval/): Android · Coming soon. Wi-Fi guard & speed test. See who's on your Wi-Fi, test your speed, check your router's security and find hidden cameras — 25+ free network tools.
+- [Vannam](https://anbushan.github.io/vannam/): Android · Coming soon. Color call screen & dialer. A clean default phone app with Contact Posters, 60+ call themes, call blocking and Medical ID. Your contacts stay on your phone.
+- [Kalakku](https://anbushan.github.io/kalakku/): Android · Coming soon. Video & photo editor in Tamil and English. Multi-clip timeline with trim, split, speed, text, filters, templates and collages — every edit runs on the phone, no uploads.
+- [StatusKeep](https://anbushan.github.io/statuskeep/): Android · Coming soon. Status saver for images and videos. Save the statuses you've viewed in the format you choose, with bulk save, repost and greetings, in 5 languages.
+- [Orbit Pointer](https://anbushan.github.io/orbitpointer/): Android · Coming soon. Satellite dish alignment, made exact. Exact angles, compass, AR and 3D dish view, rain and sun-outage alerts, ISS tracking and installer tools.
+- [2048 Merge](https://anbushan.github.io/play2048merge/): Android · Coming soon. Slide & drop puzzle with 10 game modes. Classic, Drop & merge, Link, Pop, Zen, a Daily board, weekly tournaments, 64 levels and 2-minute Versus races.
+- [Rashi Saathi](https://anbushan.github.io/rashisaathi/): Android · Coming soon. राशि साथी — Hindi rashifal & panchang. Daily rashifal, Panchang, free kundli and kundli matching, muhurat, festivals and vrat in Hindi and English — calculated on your phone, no account.
+- [Vettri Thondan](https://anbushan.github.io/vettri-thondan/): Android · Coming soon. News & schemes, in Tamil and English. News, events, announcements, district office-bearers, candidates and government schemes, with push notifications. An unofficial supporter app.
+- [PDFCure for Android](https://pdf-cure.vercel.app/): Android · Coming soon. PDFCure's PDF tools in your pocket. The same tool catalogue as pdf-cure.com — merge, split, compress, convert and sign PDFs on your phone, in every language the site supports.
+
+## Client projects
+
+- [ACE](https://www.aceuae.com/): Frontend Developer. NextJS, NodeJS, EPG, BluePay, SAP Gigya, Algolia, Bloomreach, Figma. ACE is an e-commerce platform based in Dubai where I implemented various features like payment integration with EPG and BluePay, user authentication using SAP Gigya, wishlist and product listing with Algolia, SEO via Google, and event tracking through Bloomreach. The application supports multi-country support including Dubai, Bahrain, and Qatar. The design was sourced from Figma and the stack includes Next.js for frontend and Node.js for backend.
+- [MNS](https://www.marksandspencer.sg/): Frontend Developer. NextJS, NodeJS, EPG, BluePay, SAP Gigya, Algolia, Bloomreach, Figma. MNS is an e-commerce platform similar to ACE, serving the Dubai region. I contributed to implementing payment gateways (EPG and BluePay), login and signup using SAP Gigya, wishlist and PLP powered by Algolia, SEO improvements using Google tools, and integrated Bloomreach for analytics. The site design was based on Figma files. The stack included Next.js and Node.js.
+- [Approve It](https://approve-it.net/): Full Stack Developer. NextJS, NodeJS, MongoDB, TailwindCSS, TypeScript. Approve It is a modern digital approval management platform available at https://approve-it.net/. My contributions included front-end and back-end enhancements, integrating new approval workflows and improving user experience across modules. The app streamlines team approvals and documentation.
+- [Vinobridge](https://vinobridge.io/): Full Stack Developer. NextJS, NodeJS, TypeScript, Stripe, MongoDB. Vinefera is a wine business platform targeting the U.S. market. I contributed to developing core modules of the application, focusing on user experience, product catalog, and e-commerce features. The platform handles customer subscriptions, wine product listings, and seamless checkout.
+- [Rhythm – Cardiology Platform](https://www.myrhythmnow.com/): Frontend Developer. NextJS, TypeScript, TailwindCSS, NodeJS, Chart.js, AWS. Rhythm is a healthcare platform focused on cardiology, accessible at https://www.myrhythmnow.com/. I worked on multiple aspects of the platform including patient dashboards, data visualization, and integrating third-party medical APIs. The application ensures HIPAA compliance and secure access.
+- [Torchlite PRM Platform](https://partners.torchlite.com/): Frontend Developer. React, JavaScript, HTML5, CSS3. Torchlite is an innovative Channel & Partner Relationship Management (PRM) platform designed to support growing partnership programs. I contributed to developing the user interface using React, ensuring a seamless experience for partner onboarding, program visibility, and task management.
+- [Powderkeg](https://powderkeg.com/): Frontend Developer. WordPress, PHP, HTML, CSS, JavaScript. Powderkeg is a community-focused platform showcasing top tech companies and professionals. I contributed to enhancing the website experience using WordPress, working on custom page templates, content optimization, and ensuring responsiveness across devices.
