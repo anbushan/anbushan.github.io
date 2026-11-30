@@ -38,7 +38,7 @@ HTML, CSS, Javascript, Typescript, React, Next JS, React Native, Kotlin, Tailwin
 ## Products
 
 - [PDFCure](https://anbushan.github.io/portfolio/apps/pdfcure/): Web browser · Live. Free PDF tools that never leave your browser. 50+ tools to merge, split, compress, convert, sign, and edit PDFs — all processed locally in your browser, no account and no file uploads required.
-- [Grabit](https://anbushan.github.io/portfolio/apps/grabit/): Google Chrome · Coming soon. Download video, audio, images and files from any page. A Chrome side-panel downloader with a quality picker, convert, trim and ZIP. Everything runs on your computer — no backend, no account.
+- [Grabit](https://anbushan.github.io/portfolio/apps/grabit/): Google Chrome · Live. Download video, audio, images and files from any page. A Chrome side-panel downloader with a quality picker, convert, trim and ZIP. Everything runs on your computer — no backend, no account.
 - [PDFCure Desktop](https://anbushan.github.io/portfolio/apps/pdfcure-desktop/): Windows, macOS · Coming soon. PDFCure's core tools as a native, offline desktop app. Merge, split, compress and edit PDFs natively and offline, with the full 200+ tool catalogue one click away. Built with Tauri, React and Rust.
 - [Tamil Calendar](https://anbushan.github.io/portfolio/apps/tamil-calendar/): Android · Coming soon. தமிழ் நாட்காட்டி — offline Tamil calendar. Panchangam, nalla neram, rasipalan, jathagam and festivals, all calculated on the phone with no backend.
 - [Telugu Panchangam](https://anbushan.github.io/portfolio/apps/telugu-panchangam/): Android · Coming soon. తెలుగు పంచాంగం — offline Telugu calendar. Panchangam, Rahu kalam, festivals, muhurtham, jathakam and rasi phalalu, with a Wear OS companion.

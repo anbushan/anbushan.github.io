@@ -8,7 +8,7 @@
 ## App pages
 
 - [BillPannu](https://anbushan.github.io/billpannu/): BillPannu – free offline GST billing, stock and udhaar app for Indian shops, in Tamil, Hindi and 8 more languages.
-- [Grabit](https://anbushan.github.io/grabit/): Grabit – a Chrome extension that downloads video, audio, images and files from the web pages you visit. Quality picker, convert, trim, ZIP. Runs on your computer, no account.
+- [Grabit](https://anbushan.github.io/grabit/): Grabit (live on the Chrome Web Store) – a Chrome extension that downloads video, audio, images and files from the web pages you visit. Quality picker, convert, trim, ZIP. Runs on your computer, no account.
 - [Kalakku](https://anbushan.github.io/kalakku/): Kalakku – video and photo editor for Android, in Tamil and English.
 - [Nalam](https://anbushan.github.io/nalam/): Nalam (நலம்) – private health and fitness tracker in Tamil, Hindi and English: steps, workouts, yoga, food, water and sleep. Offline, no account, no ads.
 - [NetKaval](https://anbushan.github.io/netkaval/): NetKaval – see who's on your Wi-Fi, test your internet speed, check your router's security and find hidden cameras. 25+ free network tools, no account.
