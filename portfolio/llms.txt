@@ -12,7 +12,11 @@
 
 ## About
 
-My name is Anbazhagan Venkatesan. I am a professional and enthusiastic programmer in my daily life. I am a quick learner with a self-learning attitude. I love to learn and explore new technologies and am passionate about problem-solving. I love almost all the stacks of web application development and love to make the web more open to the world. My core skill is based on JavaScript and I love to do most of the things using JavaScript. I am available for any kind of job opportunity that suits my skills and interests.
+I'm a Technical Lead at InfoVision in Bengaluru, building for the web since 2018. I started as a full-stack developer at Szigony, joined InfoVision as a Technical Specialist in 2024 and was promoted to Technical Lead in April 2026.
+
+At work I've shipped multi-country e-commerce for ACE and Marks & Spencer, a cardiology platform for US patients, a US wine marketplace, and approval and partner-management tools, mostly with Next.js, Node.js and TypeScript.
+
+Outside work I build products for people who rarely get good software in their own language: Tamil, Telugu and Kannada calendars, a Tanglish keyboard, offline GST billing for small shops and more. That's 15 Android apps in Kotlin and React Native, plus a desktop app and a Chrome extension.
 
 ## Experience
 
@@ -33,24 +37,24 @@ HTML, CSS, Javascript, Typescript, React, Next JS, React Native, Kotlin, Tailwin
 
 ## Products
 
-- [PDFCure](https://pdf-cure.vercel.app/): Web browser · Live. Free PDF tools that never leave your browser. 50+ tools to merge, split, compress, convert, sign, and edit PDFs — all processed locally in your browser, no account and no file uploads required.
-- [Grabit](https://anbushan.github.io/grabit/): Google Chrome · Coming soon. Download video, audio, images and files from any page. A Chrome side-panel downloader with a quality picker, convert, trim and ZIP. Everything runs on your computer — no backend, no account.
-- [PDFCure Desktop](https://pdf-cure.vercel.app/): Windows, macOS · Coming soon. PDFCure's core tools as a native, offline desktop app. Merge, split, compress and edit PDFs natively and offline, with the full 200+ tool catalogue one click away. Built with Tauri, React and Rust.
-- [Tamil Calendar](https://anbushan.github.io/tamilcalendar/): Android · Coming soon. தமிழ் நாட்காட்டி — offline Tamil calendar. Panchangam, nalla neram, rasipalan, jathagam and festivals, all calculated on the phone with no backend.
-- [Telugu Panchangam](https://anbushan.github.io/telugucalendar/): Android · Coming soon. తెలుగు పంచాంగం — offline Telugu calendar. Panchangam, Rahu kalam, festivals, muhurtham, jathakam and rasi phalalu, with a Wear OS companion.
-- [Panchanga Plus](https://anbushan.github.io/panchangaplus/): Android · Coming soon. ಪಂಚಾಂಗ ಪ್ಲಸ್ — offline Kannada calendar. Daily panchanga, Rahu kala, festivals, rashi bhavishya, marriage matching, reminders and home-screen widgets.
-- [Tamil Keyboard](https://anbushan.github.io/tamilkeyboard/): Android · Coming soon. Type Tanglish, get Tamil. Type “vanakkam”, get “வணக்கம்”. A native Android keyboard with stickers, voice, handwriting and themes — nothing leaves the phone.
-- [BillPannu](https://anbushan.github.io/billpannu/): Android · Coming soon. Free offline GST billing for Indian shops. Billing, stock and udhaar in Tamil, Hindi and 8 more languages. Works fully offline, no backend.
-- [Nalam](https://anbushan.github.io/nalam/): Android · Coming soon. நலம் — private health & fitness tracker. Steps, workouts, yoga, food, water and sleep in Tamil, Hindi and English. Offline, no account, no ads.
-- [NetKaval](https://anbushan.github.io/netkaval/): Android · Coming soon. Wi-Fi guard & speed test. See who's on your Wi-Fi, test your speed, check your router's security and find hidden cameras — 25+ free network tools.
-- [Vannam](https://anbushan.github.io/vannam/): Android · Coming soon. Color call screen & dialer. A clean default phone app with Contact Posters, 60+ call themes, call blocking and Medical ID. Your contacts stay on your phone.
-- [Kalakku](https://anbushan.github.io/kalakku/): Android · Coming soon. Video & photo editor in Tamil and English. Multi-clip timeline with trim, split, speed, text, filters, templates and collages — every edit runs on the phone, no uploads.
-- [StatusKeep](https://anbushan.github.io/statuskeep/): Android · Coming soon. Status saver for images and videos. Save the statuses you've viewed in the format you choose, with bulk save, repost and greetings, in 5 languages.
-- [Orbit Pointer](https://anbushan.github.io/orbitpointer/): Android · Coming soon. Satellite dish alignment, made exact. Exact angles, compass, AR and 3D dish view, rain and sun-outage alerts, ISS tracking and installer tools.
-- [2048 Merge](https://anbushan.github.io/play2048merge/): Android · Coming soon. Slide & drop puzzle with 10 game modes. Classic, Drop & merge, Link, Pop, Zen, a Daily board, weekly tournaments, 64 levels and 2-minute Versus races.
-- [Rashi Saathi](https://anbushan.github.io/rashisaathi/): Android · Coming soon. राशि साथी — Hindi rashifal & panchang. Daily rashifal, Panchang, free kundli and kundli matching, muhurat, festivals and vrat in Hindi and English — calculated on your phone, no account.
-- [Vettri Thondan](https://anbushan.github.io/vettri-thondan/): Android · Coming soon. News & schemes, in Tamil and English. News, events, announcements, district office-bearers, candidates and government schemes, with push notifications. An unofficial supporter app.
-- [PDFCure for Android](https://pdf-cure.vercel.app/): Android · Coming soon. PDFCure's PDF tools in your pocket. The same tool catalogue as pdf-cure.com — merge, split, compress, convert and sign PDFs on your phone, in every language the site supports.
+- [PDFCure](https://anbushan.github.io/portfolio/apps/pdfcure/): Web browser · Live. Free PDF tools that never leave your browser. 50+ tools to merge, split, compress, convert, sign, and edit PDFs — all processed locally in your browser, no account and no file uploads required.
+- [Grabit](https://anbushan.github.io/portfolio/apps/grabit/): Google Chrome · Coming soon. Download video, audio, images and files from any page. A Chrome side-panel downloader with a quality picker, convert, trim and ZIP. Everything runs on your computer — no backend, no account.
+- [PDFCure Desktop](https://anbushan.github.io/portfolio/apps/pdfcure-desktop/): Windows, macOS · Coming soon. PDFCure's core tools as a native, offline desktop app. Merge, split, compress and edit PDFs natively and offline, with the full 200+ tool catalogue one click away. Built with Tauri, React and Rust.
+- [Tamil Calendar](https://anbushan.github.io/portfolio/apps/tamil-calendar/): Android · Coming soon. தமிழ் நாட்காட்டி — offline Tamil calendar. Panchangam, nalla neram, rasipalan, jathagam and festivals, all calculated on the phone with no backend.
+- [Telugu Panchangam](https://anbushan.github.io/portfolio/apps/telugu-panchangam/): Android · Coming soon. తెలుగు పంచాంగం — offline Telugu calendar. Panchangam, Rahu kalam, festivals, muhurtham, jathakam and rasi phalalu, with a Wear OS companion.
+- [Panchanga Plus](https://anbushan.github.io/portfolio/apps/panchanga-plus/): Android · Coming soon. ಪಂಚಾಂಗ ಪ್ಲಸ್ — offline Kannada calendar. Daily panchanga, Rahu kala, festivals, rashi bhavishya, marriage matching, reminders and home-screen widgets.
+- [Tamil Keyboard](https://anbushan.github.io/portfolio/apps/tamil-keyboard/): Android · Coming soon. Type Tanglish, get Tamil. Type “vanakkam”, get “வணக்கம்”. A native Android keyboard with stickers, voice, handwriting and themes — nothing leaves the phone.
+- [BillPannu](https://anbushan.github.io/portfolio/apps/billpannu/): Android · Coming soon. Free offline GST billing for Indian shops. Billing, stock and udhaar in Tamil, Hindi and 8 more languages. Works fully offline, no backend.
+- [Nalam](https://anbushan.github.io/portfolio/apps/nalam/): Android · Coming soon. நலம் — private health & fitness tracker. Steps, workouts, yoga, food, water and sleep in Tamil, Hindi and English. Offline, no account, no ads.
+- [NetKaval](https://anbushan.github.io/portfolio/apps/netkaval/): Android · Coming soon. Wi-Fi guard & speed test. See who's on your Wi-Fi, test your speed, check your router's security and find hidden cameras — 25+ free network tools.
+- [Vannam](https://anbushan.github.io/portfolio/apps/vannam/): Android · Coming soon. Color call screen & dialer. A clean default phone app with Contact Posters, 60+ call themes, call blocking and Medical ID. Your contacts stay on your phone.
+- [Kalakku](https://anbushan.github.io/portfolio/apps/kalakku/): Android · Coming soon. Video & photo editor in Tamil and English. Multi-clip timeline with trim, split, speed, text, filters, templates and collages — every edit runs on the phone, no uploads.
+- [StatusKeep](https://anbushan.github.io/portfolio/apps/statuskeep/): Android · Coming soon. Status saver for images and videos. Save the statuses you've viewed in the format you choose, with bulk save, repost and greetings, in 5 languages.
+- [Orbit Pointer](https://anbushan.github.io/portfolio/apps/orbit-pointer/): Android · Coming soon. Satellite dish alignment, made exact. Exact angles, compass, AR and 3D dish view, rain and sun-outage alerts, ISS tracking and installer tools.
+- [2048 Merge](https://anbushan.github.io/portfolio/apps/2048-merge/): Android · Coming soon. Slide & drop puzzle with 10 game modes. Classic, Drop & merge, Link, Pop, Zen, a Daily board, weekly tournaments, 64 levels and 2-minute Versus races.
+- [Rashi Saathi](https://anbushan.github.io/portfolio/apps/rashi-saathi/): Android · Coming soon. राशि साथी — Hindi rashifal & panchang. Daily rashifal, Panchang, free kundli and kundli matching, muhurat, festivals and vrat in Hindi and English — calculated on your phone, no account.
+- [Vettri Thondan](https://anbushan.github.io/portfolio/apps/vettri-thondan/): Android · Coming soon. News & schemes, in Tamil and English. News, events, announcements, district office-bearers, candidates and government schemes, with push notifications. An unofficial supporter app.
+- [PDFCure for Android](https://anbushan.github.io/portfolio/apps/pdfcure-for-android/): Android · Coming soon. PDFCure's PDF tools in your pocket. The same tool catalogue as pdf-cure.com — merge, split, compress, convert and sign PDFs on your phone, in every language the site supports.
 
 ## Client projects
 
