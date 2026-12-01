@@ -1,0 +1,994 @@
+{
+  "version": "2026.11.30-4",
+  "dropdown": {
+    "panel": ".dropdown_scroll",
+    "option": ".dropdown_scroll li, [class*='floatingDropdown_listItem']"
+  },
+  "passportPopup": {
+    "container": "[class*='passportVisaPopup']",
+    "fields": {
+      "number": "input[name='passportNumber']",
+      "country": "input[name='country']",
+      "visaNumber": "input[name='visaNumber']",
+      "visaType": "input[name='visaType']",
+      "visaValidity": "input[name='visaValidityDate']"
+    }
+  },
+  "flows": [
+    {
+      "id": "spat",
+      "label": "Special Entry Darshan (Sri PAT)",
+      "status": "verified",
+      "match": {
+        "host": "ttdevasthanams.ap.gov.in",
+        "pathIncludes": [
+          "/spat/pilgrim-details"
+        ],
+        "hashIncludes": [],
+        "query": {}
+      },
+      "maxRows": 6,
+      "rows": {
+        "name": {
+          "names": [
+            "fname",
+            "name"
+          ],
+          "labels": [
+            "Name"
+          ],
+          "kind": "text"
+        },
+        "age": {
+          "names": [
+            "age"
+          ],
+          "labels": [
+            "Age"
+          ],
+          "kind": "number"
+        },
+        "gender": {
+          "names": [
+            "gender"
+          ],
+          "labels": [
+            "Gender"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "M": [
+              "Male"
+            ],
+            "F": [
+              "Female"
+            ],
+            "T": [
+              "Transgender",
+              "Third Gender",
+              "Others"
+            ]
+          }
+        },
+        "idType": {
+          "names": [
+            "photoIdType",
+            "idType"
+          ],
+          "labels": [
+            "Photo ID Proof",
+            "ID Proof",
+            "Id Type"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "aadhaar": [
+              "Aadhaar Card",
+              "Aadhaar",
+              "AADHAR",
+              "Aadhar Card"
+            ],
+            "passport": [
+              "Passport"
+            ]
+          }
+        },
+        "idNumber": {
+          "names": [
+            "idProofNumber",
+            "idNumber"
+          ],
+          "labels": [
+            "Photo Id Number",
+            "ID Number",
+            "Id Proof Number"
+          ],
+          "kind": "text"
+        }
+      },
+      "contact": {},
+      "guarded": true,
+      "continueButton": [
+        "Continue"
+      ],
+      "neverClick": [
+        "Pay",
+        "Confirm",
+        "Submit",
+        "Book"
+      ],
+      "notes": []
+    },
+    {
+      "id": "sed",
+      "label": "₹300 Special Entry Darshan",
+      "status": "reported",
+      "match": {
+        "host": "ttdevasthanams.ap.gov.in",
+        "pathIncludes": [
+          "pilgrim-details"
+        ],
+        "hashIncludes": [],
+        "query": {
+          "flow": "sed"
+        }
+      },
+      "maxRows": 6,
+      "rows": {
+        "name": {
+          "names": [
+            "fname",
+            "name"
+          ],
+          "labels": [
+            "Name"
+          ],
+          "kind": "text"
+        },
+        "age": {
+          "names": [
+            "age"
+          ],
+          "labels": [
+            "Age"
+          ],
+          "kind": "number"
+        },
+        "gender": {
+          "names": [
+            "gender"
+          ],
+          "labels": [
+            "Gender"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "M": [
+              "Male"
+            ],
+            "F": [
+              "Female"
+            ],
+            "T": [
+              "Transgender",
+              "Third Gender",
+              "Others"
+            ]
+          }
+        },
+        "idType": {
+          "names": [
+            "photoIdType",
+            "idType"
+          ],
+          "labels": [
+            "Photo ID Proof",
+            "ID Proof",
+            "Id Type"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "aadhaar": [
+              "Aadhaar Card",
+              "Aadhaar",
+              "AADHAR",
+              "Aadhar Card"
+            ],
+            "passport": [
+              "Passport"
+            ]
+          }
+        },
+        "idNumber": {
+          "names": [
+            "idProofNumber",
+            "idNumber"
+          ],
+          "labels": [
+            "Photo Id Number",
+            "ID Number",
+            "Id Proof Number"
+          ],
+          "kind": "text"
+        }
+      },
+      "contact": {
+        "email": {
+          "names": [
+            "emailId",
+            "email"
+          ],
+          "labels": [
+            "Email"
+          ],
+          "kind": "text"
+        },
+        "city": {
+          "names": [
+            "city"
+          ],
+          "labels": [
+            "City"
+          ],
+          "kind": "text"
+        },
+        "state": {
+          "names": [
+            "state"
+          ],
+          "labels": [
+            "State"
+          ],
+          "kind": "dropdown"
+        },
+        "country": {
+          "names": [
+            "country"
+          ],
+          "labels": [
+            "Country"
+          ],
+          "kind": "dropdown"
+        },
+        "pincode": {
+          "names": [
+            "pincode"
+          ],
+          "labels": [
+            "Pincode",
+            "Pin Code"
+          ],
+          "kind": "text"
+        }
+      },
+      "guarded": true,
+      "continueButton": [
+        "Continue"
+      ],
+      "neverClick": [
+        "Pay",
+        "Confirm",
+        "Submit",
+        "Book"
+      ],
+      "notes": []
+    },
+    {
+      "id": "arjitha-seva",
+      "label": "Arjitha Seva / Divyanugraha Homam",
+      "status": "reported",
+      "match": {
+        "host": "ttdevasthanams.ap.gov.in",
+        "pathIncludes": [
+          "/arjitha-seva"
+        ],
+        "hashIncludes": [],
+        "query": {
+          "section": "pilgrim-details"
+        }
+      },
+      "maxRows": 6,
+      "rows": {
+        "name": {
+          "names": [
+            "name",
+            "fname"
+          ],
+          "labels": [
+            "Name"
+          ],
+          "kind": "text"
+        },
+        "age": {
+          "names": [
+            "age"
+          ],
+          "labels": [
+            "Age"
+          ],
+          "kind": "number"
+        },
+        "gender": {
+          "names": [
+            "gender"
+          ],
+          "labels": [
+            "Gender"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "M": [
+              "Male"
+            ],
+            "F": [
+              "Female"
+            ],
+            "T": [
+              "Transgender",
+              "Third Gender",
+              "Others"
+            ]
+          }
+        },
+        "idType": {
+          "names": [
+            "idType",
+            "photoIdType"
+          ],
+          "labels": [
+            "ID Proof",
+            "Photo ID Proof"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "aadhaar": [
+              "Aadhaar Card",
+              "Aadhaar",
+              "AADHAR",
+              "Aadhar Card"
+            ],
+            "passport": [
+              "Passport"
+            ]
+          }
+        },
+        "idNumber": {
+          "names": [
+            "idNumber",
+            "idProofNumber"
+          ],
+          "labels": [
+            "ID Number",
+            "Photo Id Number"
+          ],
+          "kind": "text"
+        }
+      },
+      "contact": {
+        "email": {
+          "names": [
+            "pilgrimEmail"
+          ],
+          "labels": [
+            "Email"
+          ],
+          "kind": "text"
+        },
+        "city": {
+          "names": [
+            "pilgrimCity"
+          ],
+          "labels": [
+            "City"
+          ],
+          "kind": "text"
+        },
+        "state": {
+          "names": [
+            "pilgrimState"
+          ],
+          "labels": [
+            "State"
+          ],
+          "kind": "dropdown"
+        },
+        "country": {
+          "names": [
+            "pilgrimCountry"
+          ],
+          "labels": [
+            "Country"
+          ],
+          "kind": "dropdown"
+        },
+        "pincode": {
+          "names": [
+            "pilgrimPincode"
+          ],
+          "labels": [
+            "Pincode"
+          ],
+          "kind": "text"
+        }
+      },
+      "gothram": {
+        "names": [
+          "gothram"
+        ],
+        "labels": [
+          "Gothram"
+        ],
+        "kind": "text"
+      },
+      "guarded": true,
+      "continueButton": [
+        "Continue"
+      ],
+      "neverClick": [
+        "Pay",
+        "Confirm",
+        "Submit",
+        "Book"
+      ],
+      "notes": []
+    },
+    {
+      "id": "seva-dip",
+      "label": "Seva e-DIP (Lucky Dip)",
+      "status": "reported",
+      "match": {
+        "host": "ttdevasthanams.ap.gov.in",
+        "pathIncludes": [
+          "/seva-dip/seva-dip-form"
+        ],
+        "hashIncludes": [],
+        "query": {}
+      },
+      "maxRows": 6,
+      "rows": {
+        "name": {
+          "names": [
+            "name",
+            "fname"
+          ],
+          "labels": [
+            "Name"
+          ],
+          "kind": "text"
+        },
+        "age": {
+          "names": [
+            "age"
+          ],
+          "labels": [
+            "Age"
+          ],
+          "kind": "text"
+        },
+        "gender": {
+          "names": [
+            "gender"
+          ],
+          "labels": [
+            "Gender"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "M": [
+              "Male"
+            ],
+            "F": [
+              "Female"
+            ],
+            "T": [
+              "Transgender",
+              "Third Gender",
+              "Others"
+            ]
+          }
+        },
+        "idType": {
+          "names": [
+            "idType",
+            "photoIdType"
+          ],
+          "labels": [
+            "ID Proof"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "aadhaar": [
+              "Aadhaar Card",
+              "Aadhaar",
+              "AADHAR",
+              "Aadhar Card"
+            ],
+            "passport": [
+              "Passport"
+            ]
+          }
+        },
+        "idNumber": {
+          "names": [
+            "idNumber",
+            "idProofNumber"
+          ],
+          "labels": [
+            "ID Number"
+          ],
+          "kind": "text"
+        }
+      },
+      "contact": {
+        "email": {
+          "names": [
+            "pilgrimEmail"
+          ],
+          "labels": [
+            "Email"
+          ],
+          "kind": "text"
+        },
+        "city": {
+          "names": [
+            "pilgrimCity"
+          ],
+          "labels": [
+            "City"
+          ],
+          "kind": "text"
+        },
+        "state": {
+          "names": [
+            "pilgrimState"
+          ],
+          "labels": [
+            "State"
+          ],
+          "kind": "dropdown"
+        },
+        "country": {
+          "names": [
+            "pilgrimCountry"
+          ],
+          "labels": [
+            "Country"
+          ],
+          "kind": "dropdown"
+        },
+        "pincode": {
+          "names": [
+            "pilgrimPincode"
+          ],
+          "labels": [
+            "Pincode"
+          ],
+          "kind": "text"
+        }
+      },
+      "guarded": true,
+      "continueButton": [
+        "Continue"
+      ],
+      "neverClick": [
+        "Pay",
+        "Confirm",
+        "Submit",
+        "Book"
+      ],
+      "notes": [
+        "Gender must be picked before ID type, and ID type before ID number."
+      ]
+    },
+    {
+      "id": "pld",
+      "label": "Senior Citizen / Differently Abled / Medical",
+      "status": "guess",
+      "match": {
+        "host": "ttdevasthanams.ap.gov.in",
+        "pathIncludes": [
+          "/pld/"
+        ],
+        "hashIncludes": [],
+        "query": {}
+      },
+      "maxRows": 6,
+      "rows": {
+        "name": {
+          "names": [
+            "fname",
+            "name"
+          ],
+          "labels": [
+            "Name"
+          ],
+          "kind": "text"
+        },
+        "age": {
+          "names": [
+            "age"
+          ],
+          "labels": [
+            "Age"
+          ],
+          "kind": "number"
+        },
+        "gender": {
+          "names": [
+            "gender"
+          ],
+          "labels": [
+            "Gender"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "M": [
+              "Male"
+            ],
+            "F": [
+              "Female"
+            ],
+            "T": [
+              "Transgender",
+              "Third Gender",
+              "Others"
+            ]
+          }
+        },
+        "idType": {
+          "names": [
+            "photoIdType",
+            "idType"
+          ],
+          "labels": [
+            "Photo ID Proof",
+            "ID Proof",
+            "Id Type"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "aadhaar": [
+              "Aadhaar Card",
+              "Aadhaar",
+              "AADHAR",
+              "Aadhar Card"
+            ],
+            "passport": [
+              "Passport"
+            ]
+          }
+        },
+        "idNumber": {
+          "names": [
+            "idProofNumber",
+            "idNumber"
+          ],
+          "labels": [
+            "Photo Id Number",
+            "ID Number",
+            "Id Proof Number"
+          ],
+          "kind": "text"
+        }
+      },
+      "contact": {},
+      "guarded": true,
+      "continueButton": [
+        "Continue"
+      ],
+      "neverClick": [
+        "Pay",
+        "Confirm",
+        "Submit",
+        "Book"
+      ],
+      "notes": [
+        "Pick the Category yourself on the slot page."
+      ]
+    },
+    {
+      "id": "apd",
+      "label": "Angapradakshinam",
+      "status": "guess",
+      "match": {
+        "host": "ttdevasthanams.ap.gov.in",
+        "pathIncludes": [
+          "/apd/"
+        ],
+        "hashIncludes": [],
+        "query": {}
+      },
+      "maxRows": 6,
+      "rows": {
+        "name": {
+          "names": [
+            "fname",
+            "name"
+          ],
+          "labels": [
+            "Name"
+          ],
+          "kind": "text"
+        },
+        "age": {
+          "names": [
+            "age"
+          ],
+          "labels": [
+            "Age"
+          ],
+          "kind": "number"
+        },
+        "gender": {
+          "names": [
+            "gender"
+          ],
+          "labels": [
+            "Gender"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "M": [
+              "Male"
+            ],
+            "F": [
+              "Female"
+            ],
+            "T": [
+              "Transgender",
+              "Third Gender",
+              "Others"
+            ]
+          }
+        },
+        "idType": {
+          "names": [
+            "photoIdType",
+            "idType"
+          ],
+          "labels": [
+            "Photo ID Proof",
+            "ID Proof",
+            "Id Type"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "aadhaar": [
+              "Aadhaar Card",
+              "Aadhaar",
+              "AADHAR",
+              "Aadhar Card"
+            ],
+            "passport": [
+              "Passport"
+            ]
+          }
+        },
+        "idNumber": {
+          "names": [
+            "idProofNumber",
+            "idNumber"
+          ],
+          "labels": [
+            "Photo Id Number",
+            "ID Number",
+            "Id Proof Number"
+          ],
+          "kind": "text"
+        }
+      },
+      "contact": {},
+      "guarded": true,
+      "continueButton": [
+        "Continue"
+      ],
+      "neverClick": [
+        "Pay",
+        "Confirm",
+        "Submit",
+        "Book"
+      ],
+      "notes": []
+    },
+    {
+      "id": "srivani",
+      "label": "Srivani Trust (₹10,500)",
+      "status": "reported",
+      "match": {
+        "host": "tirupatibalaji.ap.gov.in",
+        "pathIncludes": [],
+        "hashIncludes": [
+          "srivaniPilgrim"
+        ],
+        "query": {}
+      },
+      "maxRows": 4,
+      "rows": {
+        "name": {
+          "names": [],
+          "namePrefix": "fName",
+          "labels": [
+            "Name"
+          ],
+          "kind": "text"
+        },
+        "age": {
+          "names": [],
+          "namePrefix": "age",
+          "labels": [
+            "Age"
+          ],
+          "kind": "text"
+        },
+        "gender": {
+          "names": [],
+          "namePrefix": "gender",
+          "labels": [
+            "Gender"
+          ],
+          "kind": "select",
+          "options": {
+            "M": [
+              "Male"
+            ],
+            "F": [
+              "Female"
+            ],
+            "T": [
+              "Transgender",
+              "Third Gender",
+              "Others"
+            ]
+          }
+        },
+        "idType": {
+          "names": [],
+          "namePrefix": "proofS",
+          "labels": [
+            "Proof"
+          ],
+          "kind": "select",
+          "options": {
+            "aadhaar": [
+              "Aadhaar Card",
+              "Aadhaar",
+              "AADHAR",
+              "Aadhar Card"
+            ],
+            "passport": [
+              "Passport"
+            ]
+          }
+        },
+        "idNumber": {
+          "names": [],
+          "namePrefix": "proofId",
+          "labels": [
+            "Proof No",
+            "ID"
+          ],
+          "kind": "text"
+        }
+      },
+      "contact": {},
+      "guarded": false,
+      "continueButton": [
+        "Continue"
+      ],
+      "neverClick": [
+        "Pay",
+        "Confirm",
+        "Submit",
+        "Book"
+      ],
+      "notes": [
+        "Indian citizens must use Aadhaar for Srivani.",
+        "Darshan date, accommodation and laddus stay your choice."
+      ]
+    },
+    {
+      "id": "generic",
+      "label": "TTD pilgrim details",
+      "status": "guess",
+      "match": {
+        "host": "ttdevasthanams.ap.gov.in",
+        "pathIncludes": [
+          "pilgrim-details"
+        ],
+        "hashIncludes": [],
+        "query": {}
+      },
+      "maxRows": 6,
+      "rows": {
+        "name": {
+          "names": [
+            "fname",
+            "name"
+          ],
+          "labels": [
+            "Name"
+          ],
+          "kind": "text"
+        },
+        "age": {
+          "names": [
+            "age"
+          ],
+          "labels": [
+            "Age"
+          ],
+          "kind": "number"
+        },
+        "gender": {
+          "names": [
+            "gender"
+          ],
+          "labels": [
+            "Gender"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "M": [
+              "Male"
+            ],
+            "F": [
+              "Female"
+            ],
+            "T": [
+              "Transgender",
+              "Third Gender",
+              "Others"
+            ]
+          }
+        },
+        "idType": {
+          "names": [
+            "photoIdType",
+            "idType"
+          ],
+          "labels": [
+            "Photo ID Proof",
+            "ID Proof",
+            "Id Type"
+          ],
+          "kind": "dropdown",
+          "options": {
+            "aadhaar": [
+              "Aadhaar Card",
+              "Aadhaar",
+              "AADHAR",
+              "Aadhar Card"
+            ],
+            "passport": [
+              "Passport"
+            ]
+          }
+        },
+        "idNumber": {
+          "names": [
+            "idProofNumber",
+            "idNumber"
+          ],
+          "labels": [
+            "Photo Id Number",
+            "ID Number",
+            "Id Proof Number"
+          ],
+          "kind": "text"
+        }
+      },
+      "contact": {},
+      "guarded": true,
+      "continueButton": [
+        "Continue"
+      ],
+      "neverClick": [
+        "Pay",
+        "Confirm",
+        "Submit",
+        "Book"
+      ],
+      "notes": []
+    }
+  ]
+}
